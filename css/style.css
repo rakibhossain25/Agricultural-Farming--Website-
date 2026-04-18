@@ -1,0 +1,12 @@
+.nav-hover{
+    transition: 0.5s;
+    border-radius: 10px;
+    background-color: rgb(141, 194, 141);
+    color: white;
+    font-weight: bold;
+}
+.nav-hover:hover{
+    background-color:gold ;
+    color: indigo !important;
+    border-radius: 18px;
+}
